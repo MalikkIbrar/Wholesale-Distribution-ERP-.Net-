@@ -15,8 +15,6 @@ This is a simple WPF Point of Sale (POS) application developed using C# and .NET
 
 1. Make sure you have [Visual Studio](https://visualstudio.microsoft.com/) installed on your machine.
 2. Clone this repository to your local machine.
-   ```bash
-   git clone https://github.com/mohamedelareeg/WPF-POS.git
 3. Open the solution file (RovaPOS.sln) in Visual Studio.
 4. Build the solution to restore dependencies and compile the application.
 5. Set the startup project to the desired application (e.g., POS, Main).
