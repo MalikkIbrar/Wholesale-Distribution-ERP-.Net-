@@ -521,6 +521,15 @@
   <ItemGroup>
     <Resource Include="elbostan.ico" />
   </ItemGroup>
+  <ItemGroup>
+    <Resource Include="pic\bank1.png" />
+    <Resource Include="pic\buy1.png" />
+    <Resource Include="pic\customers1.png" />
+    <Resource Include="pic\inventory1.png" />
+    <Resource Include="pic\pos1.png" />
+    <Resource Include="pic\Sells1.png" />
+    <Resource Include="pic\setting1.png" />
+  </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
   <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
     <PropertyGroup>
